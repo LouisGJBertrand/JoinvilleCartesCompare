@@ -1,0 +1,63 @@
+@font-face {
+  font-family: opensans; /* set name */
+  src: url(/css/fonts/opensans_standard.ttf); /* url of the font */
+}
+@font-face {
+  font-family: opensans-italic; /* set name */
+  src: url(/css/fonts/opensans_italic.ttf); /* url of the font */
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-weight: 500;
+    font-family: opensans;
+
+    box-sizing: border-box;
+}
+body
+{
+    margin-left: 20%;
+    margin-top: 2%;
+    overflow: hidden;
+    height: 100%;
+}
+
+#map_canvas
+{
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    box-shadow: 0px 0px 46px -7px rgba(0,0,0,0.39);
+    -webkit-box-shadow: 0px 0px 46px -7px rgba(0,0,0,0.39);
+    -moz-box-shadow: 0px 0px 46px -7px rgba(0,0,0,0.39);
+}
+
+#zoom_container
+{
+    position: relative;
+    top: 350px;
+    transform: scale(var(--zoom));
+    transition: transform .2s;
+}
+
+#map_container
+{
+    top: -350px;
+    position: relative;
+    transform: translate(var(--posX), var(--posY));
+    transition: transform .2s;
+}
+
+.map_layer
+{
+    position: absolute;
+
+}

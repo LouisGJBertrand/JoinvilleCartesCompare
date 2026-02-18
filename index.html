@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparatif Cartes Joinville le pont</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <h1>Outil comparatif, Cartes joinville le pont</h1>
+
+    <p>outil comparatif des différenes cartes de pollution et de répartition des richesses à joinville le pont.</p><br><br>
+
+    <div id="map_canvas" style="width: 800px; height: 700px; overflow: hidden;">
+        <div id="zoom_container">
+            <div id="map_container">
+                <img class="map_layer" src="/imgs/layer_jlp_niveau_de_vie.png" width="100%" id="map_layer_0" draggable="false">
+                <img class="map_layer" src="/imgs/layer_jlp_pollution_NO2.png" width="100%" id="map_layer_1" draggable="false">
+                <img class="map_layer" src="/imgs/layer_jlp_pollution_PM10.png" width="100%" id="map_layer_2" draggable="false">
+                <img class="map_layer" src="/imgs/layer_jlp_occupation_des_sols.png" width="100%" id="map_layer_3" draggable="false">
+                <img class="map_layer" src="/imgs/layer_jlp_impermeabilisation.png" width="100%" id="map_layer_4" draggable="false">
+                <img class="map_layer" src="/imgs/layer_jlp_lidar.png" width="100%" id="map_layer_lidar" style="opacity: .4;" draggable="false">
+                <img class="map_layer" src="/imgs/layer_jlp_roads.png" width="100%" alt="" id="map_layer_roads" draggable="false">
+            </div>
+        </div>
+    </div>
+
+    choisir un calque: <input type="range" min="0" max="100" value="0" id="layer_range"><br>
+    afficher les routes: <input type="checkbox" id="layer_show_roads">
+
+    <br>
+    <p>developpé par Loé Bertrand</p>
+    <br><br>
+
+    <script src="/js/app.js"></script>
+    <script>
+
+        console.log("bip")
+        CartesCompare.initialize();
+
+    </script>
+</body>
+</html>
